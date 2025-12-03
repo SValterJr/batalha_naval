@@ -66,11 +66,11 @@ function atirar(linha, coluna) {
 
   if (tabuleiro[linha][coluna] === 'Navio') { 
     console.log('----------Acertou um navio!-------------');
-    tabuleiroVisivel[linha][coluna] = 'X'; 
+    tabuleiroVisivel[linha][coluna] = '🚢'; 
     navios--;
   } else { 
     console.log('-----------Água!--------------');
-    tabuleiroVisivel[linha][coluna] = 'O'; 
+    tabuleiroVisivel[linha][coluna] = '🌊'; 
   }
 }
 
